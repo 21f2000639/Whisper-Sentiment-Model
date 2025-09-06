@@ -1,0 +1,9 @@
+{
+  "timestamp": "2025-09-06 14:53:45.648370",
+  "transcript": " The stale smell of old beer lingers. It takes heat to bring out the odor. A cold dip restores health and zest. A salt pickle tastes fine with ham. Tacos al pastor are my favorite. A zestful food is the hot cross bun.",
+  "sentiment": {
+    "label": "positive",
+    "score": 0.72,
+    "feedback": "The speaker expresses positive sentiment."
+  }
+}
